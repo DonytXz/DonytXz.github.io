@@ -1,11 +1,6 @@
 import { spawnSync } from 'node:child_process';
 
-const ACCEPTED_ADVISORIES = new Map([
-  [
-    'https://github.com/advisories/GHSA-fc5q-39xc-vjpf',
-    'picomatch <=4.0.7 ReDoS: no upstream patch yet; build/dev-only in static Astro site',
-  ],
-]);
+const ACCEPTED_ADVISORIES = new Map();
 
 const result = spawnSync('npm', ['audit', '--audit-level=high', '--json'], {
   encoding: 'utf8',
