@@ -2,8 +2,8 @@ import { spawnSync } from 'node:child_process';
 
 const ACCEPTED_ADVISORIES = new Map([
   [
-    'https://github.com/advisories/GHSA-fc5q-39xc-vjpf',
-    'picomatch <=4.0.7 ReDoS: no upstream patch yet; build/dev-only in static Astro site',
+    'https://github.com/advisories/GHSA-37g9-w4hg-h9qr',
+    'ws 8.22.0 DoS: dev-only via lighthouse -> puppeteer-core in static Astro site; remove once ws >=8.23.0 is locked',
   ],
 ]);
 
